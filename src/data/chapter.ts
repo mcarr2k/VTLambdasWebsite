@@ -164,8 +164,7 @@ export const roster: PledgeClass[] = [
   { name: 'Alpha Theta', brothers: ['Indie Viriyakul', 'Luke Montfort', 'Jaden Phu'] },
   {
     name: 'Alpha Iota',
-    brothers: ['Akhil Bandla', 'Ian Lee', 'Christian Truong', 'Renn Blanco', 'James Greear'],
-  },
+    brothers: ['Akhil Bandla', 'Ian Lee', 'Christian Truong', 'Renn Blanco', 'James Greear']},
   { name: 'Alpha Kappa', brothers: ['Louyi Chen', 'Alex Phu']}
   { name: 'Alpha Nu', brothers: ['Tim Tran', 'Ken Ji', 'Bago Lugogo', 'Aidan Lin', 'Trey Tam', 'Colin Yao', 'Philbert Winston', 'Nolan Dinh']}
 ];
